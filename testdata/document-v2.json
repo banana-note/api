@@ -1,0 +1,669 @@
+{
+  "contractVersion": "0.1",
+  "cases": [
+    {
+      "name": "empty",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "title"
+          },
+          {
+            "type": "paragraph"
+          }
+        ]
+      }
+    },
+    {
+      "name": "title only",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "title"
+          }
+        ]
+      }
+    },
+    {
+      "name": "without title",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "中文😀"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "heading 1",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 1
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "标题"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "heading 2",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "标题"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "heading 3",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "标题"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "heading 4",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 4
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "标题"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "heading 5",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 5
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "标题"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "heading 6",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 6
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "标题"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "marks []",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "marks ['bold']",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "marks ['italic']",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "marks ['strike']",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "strike"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "marks ['code']",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "code"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "marks ['bold', 'italic', 'strike']",
+      "valid": true,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "bold"
+                  },
+                  {
+                    "type": "italic"
+                  },
+                  {
+                    "type": "strike"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty doc",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": []
+      }
+    },
+    {
+      "name": "unknown node",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "image"
+          }
+        ]
+      }
+    },
+    {
+      "name": "late title",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": []
+          },
+          {
+            "type": "title"
+          }
+        ]
+      }
+    },
+    {
+      "name": "repeated title",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "title"
+          },
+          {
+            "type": "title"
+          }
+        ]
+      }
+    },
+    {
+      "name": "title mark",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "title",
+            "content": [
+              {
+                "type": "text",
+                "text": "标题",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "heading mark",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 1
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "标题",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid level 0",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid level 7",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 7
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid level 1.5",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 1.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid level 1",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid level None",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid marks ['code', 'bold']",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "code"
+                  },
+                  {
+                    "type": "bold"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid marks ['bold', 'bold']",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "bold"
+                  },
+                  {
+                    "type": "bold"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid marks ['italic', 'bold']",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "italic"
+                  },
+                  {
+                    "type": "bold"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid marks ['link']",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "文字",
+                "marks": [
+                  {
+                    "type": "link"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "unknown attr",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "style": "color:red"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty text",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "NUL",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "\u0000"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "null children",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "text under doc",
+      "valid": false,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "text",
+            "text": "x"
+          }
+        ]
+      }
+    }
+  ]
+}
